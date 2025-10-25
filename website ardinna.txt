@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK Kuliner Jaya - Profil Sekolah Tata Boga Terbaik</title>
+    <style>
+        /* CSS Dasar */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #A52A2A; /* Cokelat tua/merah marun kuliner */
+            color: white;
+            padding: 1em 0;
+            text-align: center;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            background-color: #8B0000; /* Lebih gelap untuk navbar */
+        }
+        nav ul li a {
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            display: block;
+        }
+        nav ul li a:hover {
+            background-color: #CD5C5C;
+        }
+        .hero-section {
+            background: url('') no-repeat center center/cover;
+            color: white;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            text-shadow: 2px 2px 4px #000000;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+        .section {
+            padding: 40px 0;
+            background-color: white;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .section h2 {
+            text-align: center;
+            color: #A52A2A;
+            margin-bottom: 30px;
+        }
+        .program-list {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+        }
+        .program-item {
+            width: 30%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 20px;
+        }
+        /* Responsiveness dasar */
+        @media (max-width: 600px) {
+            nav ul {
+                flex-direction: column;
+            }
+            .program-list {
+                flex-direction: column;
+            }
+            .program-item {
+                width: 90%;
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SMK Kuliner Jaya</h1>
+        <p>Pendidikan Tata Boga Profesional dan Berkelas Dunia</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#profil">Profil Sekolah</a></li>
+            <li><a href="#program">Program Studi</a></li>
+            <li><a href="#galeri">Galeri Karya</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero-section" id="home">
+        <h2>Mewujudkan Chef dan Foodpreneur Masa Depan</h2>
+        <p>Daftar sekarang dan mulailah perjalanan kuliner Anda!</p>
+        <button style="padding: 10px 20px; background-color: #FFD700; border: none; cursor: pointer; font-weight: bold; margin-top: 15px;">Daftar Sekarang</button>
+    </section>
+
+    <section class="section" id="profil">
+        <div class="container">
+            <h2>✨ Profil Sekolah</h2>
+            <p>SMK Kuliner Jaya berkomitmen untuk mencetak lulusan yang tidak hanya terampil memasak, tetapi juga memahami manajemen bisnis kuliner (*Food Cost, Hygiene, Foodpreneurship*). Kami didukung oleh dapur praktek modern, chef profesional, dan kurikulum berbasis industri.</p>
+            <h3>Visi & Misi</h3>
+            <p>Visi: Menjadi pusat pendidikan kuliner terkemuka di Indonesia. Misi: Menyediakan pelatihan praktis 70% dan teori 30% yang relevan dengan kebutuhan industri kuliner global.</p>
+        </div>
+    </section>
+
+    <section class="section" id="program">
+        <div class="container">
+            <h2>🍳 Program Unggulan</h2>
+            <div class="program-list">
+                <div class="program-item">
+                    <h3>Pâtisserie & Bakery</h3>
+                    <p>Fokus pada seni membuat kue, roti, dan hidangan penutup yang indah dan lezat.</p>
+                </div>
+                <div class="program-item">
+                    <h3>Gastronomi Indonesia</h3>
+                    <p>Mempertahankan dan mengembangkan teknik memasak tradisional Indonesia dengan sentuhan modern.</p>
+                </div>
+                <div class="program-item">
+                    <h3>Manajemen Kuliner</h3>
+                    <p>Mengajarkan tidak hanya memasak, tetapi juga manajemen restoran, pengadaan bahan, dan kewirausahaan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="galeri" style="background-color: #fffaf0;">
+        <div class="container">
+            <h2>📸 Galeri Karya Siswa</h2>
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-around;">
+                <img src="dish-1.jpg" alt="Karya Siswa 1" style="width: 30%; margin-bottom: 10px; border-radius: 5px;">
+                <img src="dish-2.jpg" alt="Karya Siswa 2" style="width: 30%; margin-bottom: 10px; border-radius: 5px;">
+                <img src="dish-3.jpg" alt="Karya Siswa 3" style="width: 30%; margin-bottom: 10px; border-radius: 5px;">
+            </div>
+            <p style="text-align: center; margin-top: 20px;">Lihat lebih banyak kreasi di halaman Galeri kami.</p>
+        </div>
+    </section>
+
+    <section class="section" id="kontak">
+        <div class="container">
+            <h2>📞 Kontak & Lokasi</h2>
+            <p>Alamat: Jl. Chef Juna No. 123, Kota Kuliner</p>
+            <p>Telepon: (021) 1234 5678 | Email: info@smkkulinerjaya.sch.id</p>
+            <div style="margin-top: 15px;">
+                
+            </div>
+            <p style="text-align: center; margin-top: 20px;">Ikuti kami di: <a href="#">Facebook</a> | <a href="#">Instagram</a></p>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2024 SMK Kuliner Jaya. Hak Cipta Dilindungi.
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
